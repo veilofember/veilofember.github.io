@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d0b15"><title>Midnight Crossing · The Veil of Ember</title><meta name="description" content="Play the free, spoiler-free interactive opening quest."><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="prologue.css"><script src="rules.js" defer></script><script src="prologue.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to story</a>
+<header class="header"><a class="logo" href="./"><span class="mark">✦</span><span>The Veil <em>of Ember</em></span></a><nav aria-label="Main navigation"><a href="./#adventure">The world</a><a href="prologue.html" aria-current="page">Play prologue</a><a href="play.html">Live player desk</a></nav><a class="button gold small-btn" href="https://forms.gle/4jsVHFZmsorgopVVA" target="_blank" rel="noopener">Join the waitlist</a></header>
+<main id="main" class="quest-shell">
+<section class="quest-head"><div><p class="eyebrow">CHAPTER ZERO · SOLO PROLOGUE</p><h1>Midnight <i>Crossing</i></h1></div><div class="quest-meta"><span>~10–15 min</span><span>Progress saved locally</span></div></section>
+<section id="start" class="start-panel">
+<div class="start-art"><div><p class="eyebrow">NEW GAME</p><h2>What would you become<br>in another world?</h2><p>Choose your new self. No rulebook required.</p></div></div>
+<form id="startForm"><label for="name">Your hero's name</label><input id="name" required maxlength="40" placeholder="Name your traveler" autocomplete="off"><fieldset><legend>Choose your archetype</legend><div class="hero-choices" id="classChoices"></div></fieldset><p id="classDetail" class="muted"></p><button class="button gold" type="submit">Cross the Veil →</button><button class="button glass" type="button" id="resume" hidden>Continue saved quest</button><p class="muted start-note">An original standalone prologue. Your choices and dice determine how it ends. The live campaign is a separate adventure with your GM.</p></form>
+</section>
+<section id="game" class="quest-game" hidden>
+<div class="quest-stage">
+<div class="scene" id="scene"><div class="scene-overlay"></div><div class="scene-label"><span id="locationLabel"></span><span id="chapterLabel"></span></div><div class="scene-bottom"><p class="eyebrow" id="sceneKicker"></p><h2 id="sceneTitle" tabindex="-1"></h2></div></div>
+<div class="story"><p id="sceneText"></p><div id="event" class="event" aria-live="polite" hidden></div><div id="enemy" class="enemy" hidden><div class="enemy-top"><span>ENCOUNTER</span><strong id="enemyName"></strong><b id="enemyHP"></b></div><div class="meter enemy-meter"><div id="enemyBar"></div></div><p id="enemyHint" class="muted"></p></div><div class="choices" id="choices"></div></div>
+</div>
+<aside class="quest-sidebar">
+<div class="status-card"><div class="status-heading"><div class="class-symbol" id="statusIcon"></div><div><p class="eyebrow" id="statusClass"></p><h2 id="statusName"></h2></div></div><div class="bar-label"><span>Health</span><strong id="statusHP"></strong></div><div class="meter"><div id="statusBar"></div></div><div class="quick-stats" id="statusStats"></div><div class="resource"><span>Ember tonics</span><b id="tonics"></b><button class="button glass" id="drink">Use tonic</button></div><div class="resource"><span>Class power</span><b id="power"></b></div><div class="resource"><span>Clues</span><b id="clues"></b></div></div>
+<div class="status-card dice-card"><p class="eyebrow">FATE ROLL</p><div class="quest-die" id="dieFace" aria-label="Last roll">—</div><p id="diceNote" aria-live="polite">Your first roll awaits.</p></div>
+<div class="status-card log-card"><div class="bar-label"><h3>Journey log</h3><button class="quiet" id="restart">Restart</button></div><ol id="questLog"></ol></div>
+</aside>
+</section>
+</main>
+<footer><a class="logo" href="./"><span class="mark">✦</span><span>The Veil <em>of Ember</em></span></a><span>Independent tabletop adventure · Solo prologue is not the live session.</span><a href="play.html">Open live player desk</a></footer>
+<div class="toast" id="toast" role="status"></div>
+</body></html>

@@ -1,0 +1,3 @@
+const formLink='https://forms.gle/4jsVHFZmsorgopVVA';
+const share=document.querySelector('#share');
+if(share)share.addEventListener('click',async()=>{const title='The Veil of Ember';const text='Join a free, beginner-friendly live isekai tabletop campaign!';const url=location.protocol==='file:'?formLink:location.href.split('#')[0];try{if(navigator.share){await navigator.share({title,text,url});return;}if(navigator.clipboard){await navigator.clipboard.writeText(url);const t=document.querySelector('#toast');t.textContent='Campaign link copied';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500);}else{prompt('Copy this link to share:',url)}}catch(err){if(err.name!=='AbortError')prompt('Copy this link to share:',url)}});

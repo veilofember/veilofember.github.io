@@ -35,3 +35,6 @@ body{background:radial-gradient(ellipse at 65% 27%,#2d174027,transparent 55%),va
 .class-list a:hover{background:#332346;box-shadow:0 7px 25px #dfae7240}
 @media(max-width:760px){.portal-feature{grid-template-columns:1fr;padding-top:44px;padding-bottom:48px}.portal-feature-art{min-height:290px}.portal-feature-copy>p:not(.eyebrow){font-size:16px}.portal-feature-copy .actions .button{width:100%}.hero{min-height:690px}.hero-overlay{background:linear-gradient(0deg,#0c0913 0%,#0c0913ed 39%,#100b186f 76%,#100b1810)}.feature-details{gap:6px;font-size:13px}.header nav{flex-wrap:wrap}.hero h1{font-size:clamp(52px,12vw,77px)}}
 @media(prefers-reduced-motion:reduce){.hero-art,.embers{animation:none!important}}
+
+/* Cross-adventure navigation: maintain touch targets without horizontal page overflow. */
+.header nav a{white-space:nowrap}.header nav a:hover{color:var(--gold)}@media(max-width:760px){.header:not(.portal-header) nav{flex-wrap:wrap;justify-content:center;gap:3px 14px}.header:not(.portal-header) nav a{font-size:12px;padding:6px 0}.header:not(.portal-header) .small-btn{min-height:38px}}
